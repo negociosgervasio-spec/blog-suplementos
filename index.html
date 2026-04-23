@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guia de Suplementos — Top 10</title>
+    <style>
+      :root {
+        --bg: #f7f8fb;
+        --card: #ffffff;
+        --accent: #0b6efd;
+        --muted: #6b7280;
+        --radius: 12px;
+        --max-width: 1100px;
+        font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, var(--bg), #eef2ff 60%);
+        color: #0f172a;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.45;
+      }
+      .container {
+        max-width: var(--max-width);
+        margin: 36px auto;
+        padding: 28px;
+      }
+      header {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-bottom: 18px;
+      }
+      .logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--accent), #7c3aed);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 20px;
+      }
+      p.lead {
+        margin: 8px 0 18px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 320px;
+        gap: 20px;
+        align-items: start;
+      }
+      main {
+        min-width: 0;
+      }
+
+      .card.intro {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .card.intro > img {
+        width: 100%;
+        height: 400px;
+        object-fit: fill;
+        object-position: center;
+        overflow: hidden;
+        border-radius: var(--radius);
+      }
+
+      article.card {
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 18px;
+        box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+        margin-bottom: 18px;
+      }
+      .intro h2 {
+        margin: 0 0 8px 0;
+        font-size: 18px;
+      }
+      .intro p {
+        margin: 0;
+        color: var(--muted);
+      }
+      .product-list {
+        display: grid;
+        gap: 14px;
+        margin-top: 12px;
+      }
+      .product {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        padding: 12px;
+        border-radius: 10px;
+        background: linear-gradient(180deg, #fff, #fbfdff);
+        border: 1px solid rgba(15, 23, 42, 0.03);
+      }
+      .product img {
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+        border-radius: 8px;
+        background: #fff;
+        flex-shrink: 0;
+        box-shadow: 0 6px 18px rgba(2, 6, 23, 0.04);
+      }
+      .meta {
+        flex: 1;
+        min-width: 0;
+      }
+      .meta a.title {
+        display: inline-block;
+        color: var(--accent);
+        text-decoration: underline;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      .product h3 {
+        margin: 0 0 6px 0;
+        font-size: 16px;
+      }
+
+      .product p {
+        margin: 0 0 8px 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .badges {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      .badge {
+        font-size: 12px;
+        padding: 6px 8px;
+        border-radius: 999px;
+        background: #f1f5f9;
+        color: #0f172a;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-top: 6px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 13px;
+        border: 0;
+        cursor: pointer;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #fff;
+      }
+      .btn-ghost {
+        background: transparent;
+        color: var(--accent);
+        border: 1px solid rgba(11, 110, 253, 0.12);
+      }
+      aside.sidebar {
+        position: sticky;
+        top: 28px;
+        align-self: start;
+      }
+      .mini {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 8px;
+      }
+      .note {
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 10px;
+        background: #fff7ed;
+        color: #92400e;
+        font-size: 13px;
+        border: 1px solid rgba(146, 64, 14, 0.06);
+      }
+      footer {
+        margin-top: 26px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      @media (max-width: 980px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        aside.sidebar {
+          position: static;
+        }
+        .product img {
+          width: 100px;
+          height: 100px;
+        }
+      }
+      @media (max-width: 520px) {
+        .product {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+        .product img {
+          width: 140px;
+          height: 140px;
+        }
+        .product .meta {
+          width: 100%;
+        }
+        .actions {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">SUP</div>
+        <div>
+          <h1>Os 10 Suplementos mais vendidos no Mercado Livre</h1>
+          <p class="lead">
+            Resumo objetivo dos produtos mais procurados, com indicações, doses
+            típicas e cuidados. Conteúdo informativo, sem tom comercial.
+          </p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <main>
+          <section class="card intro" aria-labelledby="intro-title">
+            <h2 id="intro-title">Contexto</h2>
+            <p>
+              Com a crescente preocupação por saúde e rendimento físico, os
+              suplementos alimentares ganharam espaço no dia a dia de muita
+              gente. O Mercado Livre, com sua variedade de marcas e ofertas,
+              tornou‑se um destino comum para quem procura produtos confiáveis.
+              Dos ganhos musculares ao suporte imunológico, há suplementos para
+              diferentes finalidades.
+            </p>
+            <p>
+              A seguir, você encontrará
+              <strong>os 10 suplementos mais vendidos no Mercado Livre</strong>,
+              incluindo whey protein, pré‑treinos, ômega‑3, multivitamínicos e
+              outros itens populares. Neste artigo vamos explicar rapidamente os
+              benefícios de cada produto e dar informações que ajudam a decidir
+              qual suplemento combina com seus objetivos de bem‑estar e treino.
+            </p>
+            <img
+              src="./images/mercado-livre-seeklogo.png"
+              alt="Logo do Mercado Livre"
+            />
+          </section>
+
+          <section class="card" aria-labelledby="list-title">
+            <h2 id="list-title">Produtos</h2>
+
+            <div id="productContainer" class="product-list" aria-live="polite">
+              <!-- Os artigos serão inseridos aqui pelo JavaScript -->
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="safety-title">
+            <h2 id="safety-title">Cuidados</h2>
+            <p class="mini">
+              Consulte um profissional antes de iniciar suplementação,
+              especialmente se houver condições médicas, uso de medicamentos ou
+              dúvidas sobre dosagem.
+            </p>
+            <div class="note">
+              Aviso: conteúdo informativo. Procure orientação de nutricionista
+              ou médico para recomendações personalizadas.
+            </div>
+          </section>
+        </main>
+
+        <!-- <aside class="sidebar">
+          <div class="card">
+            <h3>Como editar</h3>
+            <p class="mini">
+              Abra este arquivo e localize o array <code>products</code> no
+              final do documento. Atualize os campos <code>image</code> e
+              <code>affiliate</code> com suas URLs.
+            </p>
+            <h4 style="margin-top: 12px; margin-bottom: 6px">Boas práticas</h4>
+            <ul
+              style="
+                padding-left: 18px;
+                margin: 0;
+                color: var(--muted);
+                font-size: 13px;
+              "
+            >
+              <li>Use imagens claras e alt text descritivo.</li>
+              <li>Mantenha linguagem informativa, sem chamadas de venda.</li>
+              <li>Indique doses típicas e contraindicações quando houver.</li>
+            </ul>
+          </div>
+        </aside> -->
+      </div>
+
+      <footer>Template neutro para blog informativo sobre suplementos.</footer>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
